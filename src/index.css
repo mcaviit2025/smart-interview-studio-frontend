@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-gray-50 text-slate-800 font-sans antialiased;
+    min-width: 320px;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid rgb(59 130 246 / 35%);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white border border-slate-200 rounded-2xl;
+    box-shadow: 0 2px 8px rgb(15 23 42 / 4%);
+  }
+
+  .gradient-text {
+    color: #2563eb;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 bg-primary-600 hover:bg-primary-700
+           text-white font-semibold rounded-xl transition-colors duration-200
+           active:translate-y-0 disabled:opacity-60
+           disabled:cursor-not-allowed disabled:hover:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white hover:bg-slate-50 border border-slate-200 hover:border-slate-300
+           text-slate-700 font-semibold rounded-xl transition-all duration-200 hover:-translate-y-0.5
+           active:translate-y-0 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-slate-800
+           placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary-500/30 focus:border-primary-500
+           transition-all duration-200;
+  }
+}
+
+/* Keep the existing utility-based screens visually consistent while moving them to a light theme. */
+.bg-gray-950,
+.bg-gray-950\/60,
+.bg-gray-950\/80 {
+  background-color: #f7f9fc !important;
+}
+
+.bg-gray-900,
+.bg-gray-900\/80,
+.bg-gray-900\/60,
+.bg-gray-900\/40,
+.bg-gray-900\/30,
+.bg-gray-900\/20,
+.bg-gray-900\/\[0\.02\] {
+  background-color: #ffffff !important;
+}
+
+.bg-gray-800,
+.bg-gray-800\/80,
+.bg-gray-800\/60,
+.bg-gray-800\/40 {
+  background-color: #f1f5f9 !important;
+}
+
+.bg-gray-700 {
+  background-color: #e2e8f0 !important;
+}
+
+.bg-white\/5,
+.bg-white\/10,
+.bg-white\/\[0\.02\] {
+  background-color: #f8fafc !important;
+}
+
+.bg-black\/20 {
+  background-color: #f8fafc !important;
+}
+
+.text-white {
+  color: #172033 !important;
+}
+
+.text-gray-100,
+.text-gray-200 {
+  color: #1e293b !important;
+}
+
+.text-gray-300 {
+  color: #475569 !important;
+}
+
+.text-gray-400 {
+  color: #64748b !important;
+}
+
+.text-gray-500,
+.text-gray-600 {
+  color: #718096 !important;
+}
+
+.text-gray-700 {
+  color: #475569 !important;
+}
+
+.text-primary-300,
+.text-primary-400 {
+  color: #2563eb !important;
+}
+
+.text-accent-300,
+.text-accent-400 {
+  color: #2563eb !important;
+}
+
+.border-gray-900,
+.border-gray-800,
+.border-gray-800\/80,
+.border-gray-800\/60,
+.border-gray-700 {
+  border-color: #e2e8f0 !important;
+}
+
+.border-white\/10 {
+  border-color: #e2e8f0 !important;
+}
+
+.glass-card {
+  background: #fff !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 2px 8px rgb(15 23 42 / 4%);
+}
+
+.input-field {
+  background-color: #fff !important;
+  color: #1e293b !important;
+  border-color: #cbd5e1 !important;
+}
+
+.input-field::placeholder {
+  color: #94a3b8 !important;
+}
+
+.btn-secondary {
+  background-color: #fff !important;
+  color: #334155 !important;
+  border-color: #dbe3ee !important;
+}
+
+.btn-primary,
+.bg-primary-600.text-white,
+.bg-accent-600.text-white,
+.bg-gradient-to-r.text-white {
+  color: #fff !important;
+}
+
+.bg-red-950,
+.bg-red-950\/80,
+.bg-red-950\/60,
+.bg-red-950\/50,
+.bg-red-950\/40,
+.bg-red-900\/40 {
+  background-color: #fff1f2 !important;
+}
+
+.text-red-300,
+.text-red-400 {
+  color: #be123c !important;
+}
+
+.border-red-500\/30,
+.border-red-500\/40 {
+  border-color: #fecdd3 !important;
+}
+
+.bg-emerald-950,
+.bg-emerald-950\/80,
+.bg-emerald-950\/40,
+.bg-emerald-900 {
+  background-color: #ecfdf5 !important;
+}
+
+.text-emerald-300,
+.text-emerald-400 {
+  color: #047857 !important;
+}
+
+.border-emerald-500\/30 {
+  border-color: #a7f3d0 !important;
+}
+
+.bg-primary-950,
+.bg-primary-950\/80,
+.bg-primary-950\/50,
+.bg-primary-950\/40 {
+  background-color: #eff6ff !important;
+}
+
+.border-primary-500\/30,
+.border-primary-500\/40,
+.border-primary-500\/50,
+.border-primary-500\/60 {
+  border-color: #bfdbfe !important;
+}
+
+.bg-accent-950,
+.bg-accent-950\/80 {
+  background-color: #eff6ff !important;
+}
+
+.border-accent-500\/30,
+.border-accent-500\/40 {
+  border-color: #bfdbfe !important;
+}
+
+.bg-yellow-950 {
+  background-color: #fffbeb !important;
+}
+
+.text-yellow-400 {
+  color: #a16207 !important;
+}
+
+.border-yellow-500\/30 {
+  border-color: #fde68a !important;
+}
+
+[class*="hover:bg-gray-800"]:hover,
+[class*="hover:bg-gray-900"]:hover {
+  background-color: #f1f5f9 !important;
+}
+
+[class*="hover:text-white"]:hover {
+  color: #172033 !important;
+}
+
+.btn-primary:hover,
+.bg-primary-600:hover,
+.bg-accent-600:hover,
+.bg-gradient-to-r:hover {
+  color: #fff !important;
+}
+
+.navbar-shell {
+  background: rgb(255 255 255 / 96%) !important;
+  border-color: #e2e8f0 !important;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%);
+}
+
+.navbar-brand-icon {
+  color: #fff !important;
+  background: #2563eb !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 640px) {
+  .glass-card {
+    border-radius: 1rem;
+  }
+}
